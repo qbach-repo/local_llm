@@ -1,0 +1,7 @@
+torch>=2.2.0,<2.3       # allow latest 2.2.x builds
+transformers>=4.35.0,<5
+accelerate>=0.20.3,<1
+huggingface_hub>=0.17.4,<1
+sentencepiece>=0.1.99,<0.2
+numpy<2
+bitsandbytes>=0.41.0,<1   # optional, for 8-bit quantization
